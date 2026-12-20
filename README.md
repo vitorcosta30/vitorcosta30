@@ -1,9 +1,11 @@
 <div align="center">
   <h1>Hi, I'm Vitor Costa 👋</h1>
-  <p>Welcome to my GitHub profile — a place for my projects, experiments, and ongoing work.</p>
+  <p>
+    I enjoy building software, exploring new technologies, and learning by creating.
+  </p>
   <p>
     <a href="https://github.com/vitorcosta30?tab=repositories">
-      <img src="https://img.shields.io/badge/Explore-my%20repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore my repositories" />
+      <img src="https://img.shields.io/badge/Explore-My%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore my repositories" />
     </a>
     <a href="https://github.com/vitorcosta30?tab=followers">
       <img src="https://img.shields.io/github/followers/vitorcosta30?style=for-the-badge&logo=github&label=Followers" alt="GitHub followers" />
@@ -13,23 +15,31 @@
 
 ---
 
-## 📊 GitHub overview
+## 👨‍💻 About
+
+Welcome to my corner of GitHub. This is where I share the things I build, the ideas I explore, and what I learn along the way.
+
+I'm keeping this profile focused on my work and development activity rather than listing every repository. You can browse all of my public projects from the repositories link above.
+
+## 📊 GitHub at a glance
 
 <p align="center">
-  <img src="./profile/stats.svg" alt="Vitor Costa's GitHub statistics" height="190" />
-  <img src="./profile/top-langs.svg" alt="Vitor Costa's most used languages" height="190" />
+  <img src="./profile/stats.svg" alt="Vitor Costa's GitHub statistics" height="185" />
+  <img src="./profile/top-langs.svg" alt="Most used programming languages" height="185" />
 </p>
 
-## 🚀 Explore my work
-
-I'm using this profile to share projects, experiments, and things I'm building or learning. Take a look through my public repositories:
+## 🐍 Contribution activity
 
 <p align="center">
-  <a href="https://github.com/vitorcosta30?tab=repositories">Browse all repositories →</a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/contribution-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile/contribution-snake.svg" />
+    <img alt="Animated contribution graph" src="./profile/contribution-snake.svg" width="100%" />
+  </picture>
 </p>
 
 ---
 
-<p align="center">
-  <sub>📈 Statistics are regenerated automatically every day with GitHub Actions.</sub>
-</p>
+<div align="center">
+  <sub>Stats and contribution visuals are refreshed automatically every day with GitHub Actions.</sub>
+</div>
