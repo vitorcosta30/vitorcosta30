@@ -24,9 +24,13 @@ I'm keeping this profile focused on my work and development activity rather than
 ## 🚀 Featured projects
 
 <!-- AUTO-FEATURED-PROJECTS:START -->
-<p align="center">
-  <i>Projects are selected automatically from my non-archived public repositories based on recent activity and community interest.</i>
-</p>
+<div align="center">
+  <a href="https://github.com/vitorcosta30/logistics-management-frontend"><img src="./profile/featured-1.svg" alt="logistics-management-frontend repository card" width="49%" /></a>
+  <a href="https://github.com/vitorcosta30/ODSOFT_1170623_1201391_P2_AuthNUsers"><img src="./profile/featured-2.svg" alt="ODSOFT_1170623_1201391_P2_AuthNUsers repository card" width="49%" /></a>
+  <a href="https://github.com/vitorcosta30/logistics-management-backend"><img src="./profile/featured-3.svg" alt="logistics-management-backend repository card" width="49%" /></a>
+</div>
+
+<p align="center"><sub>Automatically selected from non-archived public repositories using recent activity, stars, forks and project metadata.</sub></p>
 <!-- AUTO-FEATURED-PROJECTS:END -->
 
 ## 📊 GitHub at a glance
