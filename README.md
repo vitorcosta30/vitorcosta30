@@ -21,6 +21,14 @@ Welcome to my corner of GitHub. This is where I share the things I build, the id
 
 I'm keeping this profile focused on my work and development activity rather than listing every repository. You can browse all of my public projects from the repositories link above.
 
+## 🚀 Featured projects
+
+<!-- AUTO-FEATURED-PROJECTS:START -->
+<p align="center">
+  <i>Projects are selected automatically from my non-archived public repositories based on recent activity and community interest.</i>
+</p>
+<!-- AUTO-FEATURED-PROJECTS:END -->
+
 ## 📊 GitHub at a glance
 
 <p align="center">
